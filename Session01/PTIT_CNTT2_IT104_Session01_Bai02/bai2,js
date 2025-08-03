@@ -1,0 +1,6 @@
+const a= 2;
+const arr = [1, 2, 3, 4, 5];
+a = 6;// lỗi vì const
+arr.push(6);// có thể thay đổi nội dung
+console.log(`a: ${a}`);
+console.log(`Array: ${arr}`);
